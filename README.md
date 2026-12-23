@@ -73,3 +73,8 @@ Released bitstream SHA-256
 
 `f353d2c80a24db4cb976ab6ea8af5edfdcd7d3e2c271cd7acfd55773aef9f97e`
 
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
